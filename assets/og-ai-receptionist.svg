@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">AI Phone Receptionist</title>
+  <desc id="desc">Preview image for an AI phone receptionist landing page.</desc>
+  <rect width="1200" height="630" fill="#f6f4ec"/>
+  <path d="M0 0h1200v630H0z" fill="#12221e"/>
+  <path d="M84 88h1032v454H84z" fill="#fffdf7" opacity=".08"/>
+  <circle cx="900" cy="206" r="104" fill="#6dff9d"/>
+  <circle cx="900" cy="206" r="168" fill="none" stroke="#6dff9d" stroke-width="3" opacity=".35"/>
+  <rect x="120" y="150" width="520" height="92" rx="8" fill="#fffdf7" opacity=".12"/>
+  <rect x="120" y="282" width="420" height="92" rx="8" fill="#ff735c" opacity=".16"/>
+  <text x="120" y="462" fill="#fffdf7" font-family="Georgia, serif" font-size="82" font-weight="700">AI Phone Receptionist</text>
+  <text x="124" y="520" fill="#ebe5d3" font-family="Arial, sans-serif" font-size="30">24/7 call answering, lead capture, and appointment booking.</text>
+</svg>
